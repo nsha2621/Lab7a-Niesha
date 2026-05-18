@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "954831061512",
+    "project_id": "lab-7a-niesha",
+    "storage_bucket": "lab-7a-niesha.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:954831061512:android:2b6d707046159129fa07bd",
+        "android_client_info": {
+          "package_name": "com.example.lab7a_niesha"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0sggY7hhVBUs1aqOxM9JaDf0g__y8Qa4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
